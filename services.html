@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — DCC Lab</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-mark">D</div>
+        <div>
+          <div class="brand-name">DCC Lab</div>
+          <div class="brand-sub">CIT · PHD1</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="demos.html">Demos</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="mobileToggleServices" class="mobile-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Our Services</h1>
+        <p class="muted" style="text-align:center;">Explore the full range of PHD1-enhanced products and solutions.</p>
+
+        <div class="grid services-grid">
+          <div class="service-card">
+            <h3>PHD1 for PHD</h3>
+            <p>Flagship service for books and printed storytelling with AR layers.</p>
+          </div>
+          <div class="service-card">
+            <h3>PHD1 BC</h3>
+            <p>Branded collateral, identity activation, and AR-enabled cards.</p>
+          </div>
+          <div class="service-card">
+            <h3>PHD1 MD</h3>
+            <p>Merchandise activation and e-commerce linking with immersive AR.</p>
+          </div>
+          <div class="service-card">
+            <h3>PHD1 FHC</h3>
+            <p>Family heritage & media activation: photos, stories, and AR keepsakes.</p>
+          </div>
+          <div class="service-card">
+            <h3>PHD1 for Schools</h3>
+            <p>Educational materials transformed into interactive, cultural learning tools.</p>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:2rem;">
+          <a href="contact.html" class="btn btn-gold">Start a Project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="yearServices"></span> DCC Lab</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yearServices').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>

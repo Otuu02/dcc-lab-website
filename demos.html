@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Demos — DCC Lab</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-mark">D</div>
+        <div>
+          <div class="brand-name">DCC Lab</div>
+          <div class="brand-sub">CIT · PHD1</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="demos.html" class="active">Demos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="mobileToggleDemos" class="mobile-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">PHD1 Demo Showcase</h1>
+        <p class="muted" style="text-align:center;">Experience short demo videos showcasing PHD1’s capabilities.</p>
+
+        <div class="grid demos-grid">
+          <div class="demo-card">
+            <h3>PHD1 for PHD</h3>
+            <video controls poster="assets/images/demo1-placeholder.png">
+              <source src="assets/videos/demo1.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <div style="margin-top: 1rem; text-align:center;">
+              <a href="https://wa.me/15877788404?text=Hi%20DCC%20Lab,%20I%20am%20interested%20in%20this%20demo!" 
+                 target="_blank" 
+                 class="btn btn-gold">Message on WhatsApp</a>
+              <a href="#" class="btn btn-outline">Buy on Gumroad</a>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <h3>PHD1 BC</h3>
+            <video controls poster="assets/images/demo2-placeholder.png">
+              <source src="assets/videos/demo2.mp4" type="video/mp4">
+            </video>
+            <div style="margin-top: 1rem; text-align:center;">
+              <a href="https://wa.me/15877788404?text=Hi%20DCC%20Lab,%20I%20am%20interested%20in%20this%20demo!" 
+                 target="_blank" 
+                 class="btn btn-gold">Message on WhatsApp</a>
+              <a href="#" class="btn btn-outline">Buy on Gumroad</a>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <h3>PHD1 MD</h3>
+            <video controls poster="assets/images/demo3-placeholder.png">
+              <source src="assets/videos/demo3.mp4" type="video/mp4">
+            </video>
+            <div style="margin-top: 1rem; text-align:center;">
+              <a href="https://wa.me/15877788404?text=Hi%20DCC%20Lab,%20I%20am%20interested%20in%20this%20demo!" 
+                 target="_blank" 
+                 class="btn btn-gold">Message on WhatsApp</a>
+              <a href="#" class="btn btn-outline">Buy on Gumroad</a>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <h3>PHD1 FHC</h3>
+            <video controls poster="assets/images/demo4-placeholder.png">
+              <source src="assets/videos/demo4.mp4" type="video/mp4">
+            </video>
+            <div style="margin-top: 1rem; text-align:center;">
+              <a href="https://wa.me/15877788404?text=Hi%20DCC%20Lab,%20I%20am%20interested%20in%20this%20demo!" 
+                 target="_blank" 
+                 class="btn btn-gold">Message on WhatsApp</a>
+              <a href="#" class="btn btn-outline">Buy on Gumroad</a>
+            </div>
+          </div>
+
+          <div class="demo-card demo-span">
+            <h3>Contemporary PHD1 Demo</h3>
+            <video controls poster="assets/images/demo5-placeholder.png">
+              <source src="assets/videos/demo5.mp4" type="video/mp4">
+            </video>
+            <div style="margin-top: 1rem; text-align:center;">
+              <a href="https://wa.me/15877788404?text=Hi%20DCC%20Lab,%20I%20am%20interested%20in%20this%20demo!" 
+                 target="_blank" 
+                 class="btn btn-gold">Message on WhatsApp</a>
+              <a href="#" class="btn btn-outline">Buy on Gumroad</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="yearDemos"></span> DCC Lab</div>
+    </div>
+  </footer>
+
+  <!-- Video Lightbox -->
+  <script>
+    const videos = document.querySelectorAll('.demo-card video');
+    const modal = document.createElement('div');
+    modal.classList.add('modal');
+    modal.innerHTML = `<span class="modal-close">&times;</span>`;
+    const modalVideo = document.createElement('video');
+    modalVideo.controls = true;
+    modalVideo.autoplay = true;
+    modal.appendChild(modalVideo);
+    document.body.appendChild(modal);
+
+    videos.forEach(video => {
+      video.addEventListener('click', () => {
+        modalVideo.src = video.src;
+        modal.classList.add('active');
+      });
+    });
+
+    modal.querySelector('.modal-close').addEventListener('click', () => {
+      modal.classList.remove('active');
+      modalVideo.pause();
+      modalVideo.src = '';
+    });
+
+    document.getElementById('yearDemos').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>

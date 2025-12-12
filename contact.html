@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — DCC Lab</title>
+  <meta name="description" content="Contact DCC Lab to start your PHD1 project. Books, merch, family media, education & hospitality." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    /* CONTACT HERO / LAYOUT */
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      padding: 4rem 0;
+      justify-content: space-between;
+    }
+    .contact-left {
+      flex: 1;
+      min-width: 280px;
+      color: #FFFFFF;
+    }
+    .contact-left h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #D4A017;
+      text-shadow: 0 0 15px #D4A017;
+    }
+    .contact-left p {
+      margin-bottom: 2rem;
+      color: #F2F2F2;
+    }
+    .contact-left .btn-gold {
+      margin-right: 1rem;
+      background: #D4A017;
+      color: #0D0D0D;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      display: inline-block;
+      text-decoration: none;
+      box-shadow: 0 0 20px rgba(212,160,23,0.4);
+    }
+    .contact-left .btn-gold:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #D4A017;
+    }
+    .contact-left .link-muted {
+      display: block;
+      margin-top: 1rem;
+      color: #F2F2F2;
+      text-decoration: underline;
+    }
+
+    .contact-form {
+      flex: 1;
+      min-width: 280px;
+      background: #0D0D0D;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(85,26,139,0.3);
+      color: #FFFFFF;
+    }
+    .contact-form label {
+      display: block;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    .contact-form .label {
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .contact-form input, 
+    .contact-form select, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border-radius: 8px;
+      border: none;
+      margin-bottom: 1rem;
+      background: #2E2E2E;
+      color: #FFFFFF;
+    }
+    .contact-form input:focus, 
+    .contact-form select:focus, 
+    .contact-form textarea:focus {
+      outline: none;
+      box-shadow: 0 0 10px #D4A017;
+    }
+    .contact-form button {
+      background: #D4A017;
+      color: #0D0D0D;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 20px rgba(212,160,23,0.4);
+    }
+    .contact-form button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #D4A017;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-mark">D</div>
+        <div>
+          <div class="brand-name">DCC Lab</div>
+          <div class="brand-sub">CIT · PHD1</div>
+        </div>
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="demos.html">Demos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-container">
+        <!-- LEFT INFO -->
+        <div class="contact-left">
+          <h1>Contact DCC Lab</h1>
+          <p class="muted">Start your PHD1 project. Send details below or message us on WhatsApp.</p>
+          <a id="waContact" class="btn-gold" href="https://wa.me/15877788404?text=Hi%20DCC%20Lab" target="_blank">Message on WhatsApp</a>
+          <a class="link-muted" href="mailto:giftotuuobinna1995@gmail.com">giftotuuobinna1995@gmail.com</a>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <form class="contact-form" action="mailto:giftotuuobinna1995@gmail.com" method="POST" enctype="text/plain">
+          <label>
+            <span class="label">Name</span>
+            <input type="text" name="name" required>
+          </label>
+
+          <label>
+            <span class="label">Email</span>
+            <input type="email" name="email" required>
+          </label>
+
+          <label>
+            <span class="label">Project Type</span>
+            <select name="project">
+              <option>PHD1 Books</option>
+              <option>PHD1 MERCS</option>
+              <option>PHD1 FHM</option>
+              <option>PHD1 for Schools</option>
+            </select>
+          </label>
+
+          <label>
+            <span class="label">Message</span>
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="yearContact"></span> DCC Lab</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Update year dynamically
+    document.getElementById('yearContact').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
